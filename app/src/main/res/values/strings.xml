@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App -->
+    <string name="app_name">COMP3074 Assignment 1</string>
+    <string name="stn_name">Kevin George Buhain</string>
+    <string name="stn_id">101505276</string>
+
+    <!-- Inputs (as hints only) -->
+    <string name="hint_hours">Number of hours worked</string>
+    <string name="hint_rate">Hourly rate</string>
+    <string name="hint_tax">Tax rate (e.g., 0.13 or 13)</string>
+
+    <!-- Buttons -->
+    <string name="btn_calculate">Calculate</string>
+    <string name="btn_about">About</string>
+
+    <!-- Results -->
+    <string name="lbl_pay">Pay: -</string>
+    <string name="lbl_overtime">Overtime pay: -</string>
+    <string name="lbl_total_pay">Total pay: -</string>
+    <string name="lbl_tax">Tax: -</string>
+
+    <!-- Formatted result lines -->
+    <string name="fmt_pay">Pay: %1$s</string>
+    <string name="fmt_overtime">Overtime pay: %1$s</string>
+    <string name="fmt_total">Total pay: %1$s</string>
+    <string name="fmt_tax">Tax: %1$s</string>
+
+    <!-- Optional: error messages -->
+    <string name="err_empty_hours">Please enter hours worked.</string>
+    <string name="err_empty_rate">Please enter hourly rate.</string>
+    <string name="err_empty_tax">Please enter a tax rate.</string>
+    <string name="err_invalid_input">Invalid input.</string>
+
+</resources>
